@@ -20,6 +20,6 @@ public class CountOddEven {
 		}
 
 		System.out.println("Number is Even: "+even);
-		System.out.println("Number is odd: "+odd);
+		System.out.println("Number is Odd: "+odd);
 	}
 }
